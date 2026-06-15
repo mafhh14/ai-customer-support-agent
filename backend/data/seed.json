@@ -1,0 +1,434 @@
+{
+  "customers": [
+  {
+    "customer_id": "CUST-001",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@email.com",
+    "loyalty_tier": "gold"
+  },
+  {
+    "customer_id": "CUST-002",
+    "name": "Bob Smith",
+    "email": "bob.smith@email.com",
+    "loyalty_tier": "standard"
+  },
+  {
+    "customer_id": "CUST-003",
+    "name": "Carol Williams",
+    "email": "carol.williams@email.com",
+    "loyalty_tier": "vip"
+  },
+  {
+    "customer_id": "CUST-004",
+    "name": "David Brown",
+    "email": "david.brown@email.com",
+    "loyalty_tier": "silver"
+  },
+  {
+    "customer_id": "CUST-005",
+    "name": "Eva Martinez",
+    "email": "eva.martinez@email.com",
+    "loyalty_tier": "standard"
+  },
+  {
+    "customer_id": "CUST-006",
+    "name": "Frank Lee",
+    "email": "frank.lee@email.com",
+    "loyalty_tier": "gold"
+  },
+  {
+    "customer_id": "CUST-007",
+    "name": "Grace Taylor",
+    "email": "grace.taylor@email.com",
+    "loyalty_tier": "standard"
+  },
+  {
+    "customer_id": "CUST-008",
+    "name": "Henry Davis",
+    "email": "henry.davis@email.com",
+    "loyalty_tier": "silver"
+  },
+  {
+    "customer_id": "CUST-009",
+    "name": "Iris Wilson",
+    "email": "iris.wilson@email.com",
+    "loyalty_tier": "vip"
+  },
+  {
+    "customer_id": "CUST-010",
+    "name": "Jack Anderson",
+    "email": "jack.anderson@email.com",
+    "loyalty_tier": "standard"
+  },
+  {
+    "customer_id": "CUST-011",
+    "name": "Karen Thomas",
+    "email": "karen.thomas@email.com",
+    "loyalty_tier": "gold"
+  },
+  {
+    "customer_id": "CUST-012",
+    "name": "Leo Garcia",
+    "email": "leo.garcia@email.com",
+    "loyalty_tier": "standard"
+  },
+  {
+    "customer_id": "CUST-013",
+    "name": "Mia Robinson",
+    "email": "mia.robinson@email.com",
+    "loyalty_tier": "silver"
+  },
+  {
+    "customer_id": "CUST-014",
+    "name": "Noah Clark",
+    "email": "noah.clark@email.com",
+    "loyalty_tier": "standard"
+  },
+  {
+    "customer_id": "CUST-015",
+    "name": "Olivia Lewis",
+    "email": "olivia.lewis@email.com",
+    "loyalty_tier": "gold"
+  }
+],
+  "orders": [
+  {
+    "customer_id": "CUST-001",
+    "order_id": "ORD-1001",
+    "product_name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 89.99,
+    "order_date": "2026-06-01",
+    "delivery_date": "2026-06-05",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-001",
+    "order_id": "ORD-1002",
+    "product_name": "Running Shoes",
+    "category": "Apparel",
+    "price": 129.99,
+    "order_date": "2026-05-20",
+    "delivery_date": "2026-05-25",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-002",
+    "order_id": "ORD-1003",
+    "product_name": "Clearance Winter Jacket",
+    "category": "Apparel",
+    "price": 45.00,
+    "order_date": "2026-06-05",
+    "delivery_date": "2026-06-09",
+    "status": "delivered",
+    "final_sale": true,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-002",
+    "order_id": "ORD-1004",
+    "product_name": "Coffee Maker",
+    "category": "Home",
+    "price": 79.99,
+    "order_date": "2026-06-01",
+    "delivery_date": "2026-06-04",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-003",
+    "order_id": "ORD-1005",
+    "product_name": "Designer Handbag",
+    "category": "Accessories",
+    "price": 650.00,
+    "order_date": "2026-06-03",
+    "delivery_date": "2026-06-08",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-003",
+    "order_id": "ORD-1006",
+    "product_name": "Silk Scarf",
+    "category": "Accessories",
+    "price": 89.00,
+    "order_date": "2026-05-12",
+    "delivery_date": "2026-05-16",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-004",
+    "order_id": "ORD-1007",
+    "product_name": "Laptop Stand",
+    "category": "Electronics",
+    "price": 49.99,
+    "order_date": "2026-03-01",
+    "delivery_date": "2026-03-05",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-004",
+    "order_id": "ORD-1008",
+    "product_name": "USB-C Hub",
+    "category": "Electronics",
+    "price": 35.99,
+    "order_date": "2026-05-15",
+    "delivery_date": "2026-05-18",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-005",
+    "order_id": "ORD-1009",
+    "product_name": "Ceramic Vase Set",
+    "category": "Home",
+    "price": 62.50,
+    "order_date": "2026-06-08",
+    "delivery_date": "2026-06-10",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": true,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-005",
+    "order_id": "ORD-1010",
+    "product_name": "Throw Pillows",
+    "category": "Home",
+    "price": 34.99,
+    "order_date": "2026-05-01",
+    "delivery_date": "2026-05-04",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-006",
+    "order_id": "ORD-1011",
+    "product_name": "Smart Watch",
+    "category": "Electronics",
+    "price": 299.99,
+    "order_date": "2026-04-20",
+    "delivery_date": "2026-04-25",
+    "status": "refunded",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": true
+  },
+  {
+    "customer_id": "CUST-006",
+    "order_id": "ORD-1012",
+    "product_name": "Fitness Tracker Band",
+    "category": "Electronics",
+    "price": 59.99,
+    "order_date": "2026-05-14",
+    "delivery_date": "2026-05-17",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-007",
+    "order_id": "ORD-1013",
+    "product_name": "Garden Tool Set",
+    "category": "Outdoor",
+    "price": 78.00,
+    "order_date": "2026-05-11",
+    "delivery_date": "2026-05-15",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-008",
+    "order_id": "ORD-1014",
+    "product_name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 119.99,
+    "order_date": "2026-05-09",
+    "delivery_date": "2026-05-12",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-008",
+    "order_id": "ORD-1015",
+    "product_name": "Phone Case",
+    "category": "Accessories",
+    "price": 24.99,
+    "order_date": "2026-05-16",
+    "delivery_date": "2026-05-19",
+    "status": "shipped",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-009",
+    "order_id": "ORD-1016",
+    "product_name": "Premium Espresso Machine",
+    "category": "Home",
+    "price": 899.00,
+    "order_date": "2026-06-05",
+    "delivery_date": "2026-06-09",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-009",
+    "order_id": "ORD-1017",
+    "product_name": "Luxury Candle Set",
+    "category": "Home",
+    "price": 55.00,
+    "order_date": "2026-05-13",
+    "delivery_date": "2026-05-16",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-010",
+    "order_id": "ORD-1018",
+    "product_name": "Board Game Collection",
+    "category": "Toys",
+    "price": 42.99,
+    "order_date": "2026-05-12",
+    "delivery_date": "2026-05-15",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-011",
+    "order_id": "ORD-1019",
+    "product_name": "Yoga Mat Pro",
+    "category": "Fitness",
+    "price": 68.00,
+    "order_date": "2026-05-08",
+    "delivery_date": "2026-05-11",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": true,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-011",
+    "order_id": "ORD-1020",
+    "product_name": "Resistance Bands",
+    "category": "Fitness",
+    "price": 29.99,
+    "order_date": "2026-04-01",
+    "delivery_date": "2026-04-05",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": true,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-012",
+    "order_id": "ORD-1021",
+    "product_name": "Desk Lamp LED",
+    "category": "Home",
+    "price": 54.99,
+    "order_date": "2026-05-14",
+    "delivery_date": "2026-05-17",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-013",
+    "order_id": "ORD-1022",
+    "product_name": "Kids Backpack",
+    "category": "Apparel",
+    "price": 39.99,
+    "order_date": "2026-05-10",
+    "delivery_date": "2026-05-13",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-013",
+    "order_id": "ORD-1023",
+    "product_name": "Final Sale Sunglasses",
+    "category": "Accessories",
+    "price": 19.99,
+    "order_date": "2026-05-11",
+    "delivery_date": "2026-05-14",
+    "status": "delivered",
+    "final_sale": true,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-014",
+    "order_id": "ORD-1024",
+    "product_name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 149.99,
+    "order_date": "2026-05-06",
+    "delivery_date": "2026-05-09",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-015",
+    "order_id": "ORD-1025",
+    "product_name": "Skincare Gift Set",
+    "category": "Beauty",
+    "price": 95.00,
+    "order_date": "2026-05-13",
+    "delivery_date": "2026-05-16",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  },
+  {
+    "customer_id": "CUST-015",
+    "order_id": "ORD-1026",
+    "product_name": "Organic Tea Sampler",
+    "category": "Food",
+    "price": 28.50,
+    "order_date": "2026-05-15",
+    "delivery_date": "2026-05-18",
+    "status": "delivered",
+    "final_sale": false,
+    "damaged_reported": false,
+    "refund_requested": false
+  }
+]
+}
